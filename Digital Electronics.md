@@ -4,3 +4,5 @@
 # Combinational circuit
 # Combinational Blocks
 # Sequential circuit
+# Flip Flop, Latches
+
