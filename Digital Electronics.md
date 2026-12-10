@@ -4,7 +4,7 @@
 # Combinational circuit
 # Combinational Blocks
 # Sequential circuit
-# Flip Flop, Latches
+# Flip Flop, Latches (SR, JK , D ,T)
 # Counter & Registers
 # Moore & Mealy (FSMs)
 
