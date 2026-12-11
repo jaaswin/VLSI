@@ -1,8 +1,8 @@
 # Number system
 # Boolean Algebra
 # K-Maps
-# Combinational circuit
-# Combinational Blocks (Adder, Subtractor,
+# Combinational circuit (Adder, Subtractor, Multiplexer, DeMux, Encoder, Decoder)
+# Combinational Blocks 
 # Sequential circuit
 # Flip Flop, Latches (SR, JK , D ,T)
 # Counter & Registers
